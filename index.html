@@ -1,0 +1,884 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="professional">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Akshaj — Discord &amp; Minecraft Developer, Server &amp; Community Manager</title>
+  <meta name="description" content="Portfolio of Akshaj — Discord and Minecraft developer, server management expert, community manager, animator, and freelancer with 4+ years of experience across 120+ servers.">
+  <meta name="author" content="Akshaj">
+  <meta name="theme-color" content="#070b14" id="meta-theme-color">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Akshaj — Discord &amp; Minecraft Developer Portfolio">
+  <meta property="og:description" content="Discord &amp; Minecraft development, server operations, creator management, and creative media. 4+ years, 120+ servers managed, 40+ popular servers.">
+  <meta name="twitter:card" content="summary">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Manrope:wght@400;500;600;700;800&family=Sora:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <script>
+    (function () {
+      var root = document.documentElement;
+      root.classList.add("js");
+      try {
+        var saved = localStorage.getItem("akshaj-theme");
+        if (saved && /^[a-z-]+$/.test(saved)) root.setAttribute("data-theme", saved);
+      } catch (error) {}
+    })();
+  </script>
+</head>
+<body>
+
+  <!-- Icon sprite -->
+  <svg xmlns="http://www.w3.org/2000/svg" class="svg-sprite" aria-hidden="true" focusable="false">
+    <defs>
+      <symbol id="i-discord" viewBox="0 0 24 24"><path fill="currentColor" d="M20.317 4.37a19.79 19.79 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.865-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.058a.082.082 0 0 0 .031.056 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028 14.09 14.09 0 0 0 1.226-1.994.076.076 0 0 0-.041-.106 13.107 13.107 0 0 1-1.872-.892.077.077 0 0 1-.008-.128 10.2 10.2 0 0 0 .372-.291.074.074 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.062 0a.074.074 0 0 1 .078.01c.12.098.246.198.373.292a.077.077 0 0 1-.006.127 12.3 12.3 0 0 1-1.873.892.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.84 19.84 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.839-9.674-3.55-13.662a.061.061 0 0 0-.03-.028ZM8.02 15.331c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.956-2.419 2.157-2.419 1.211 0 2.176 1.096 2.157 2.42 0 1.333-.956 2.418-2.157 2.418Zm7.975 0c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.946 2.418-2.157 2.418Z"/></symbol>
+      <symbol id="i-github" viewBox="0 0 24 24"><path fill="currentColor" d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12Z"/></symbol>
+      <symbol id="i-mail" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></symbol>
+      <symbol id="i-arrow-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+      <symbol id="i-arrow-up-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></symbol>
+      <symbol id="i-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/></symbol>
+      <symbol id="i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="m20 6-11 11-5-5"/></symbol>
+      <symbol id="i-palette" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22a10 10 0 1 1 10-10c0 2.5-1.5 4-4 4h-2.2a1.8 1.8 0 0 0-1.3 3.1c.4.4.5.9.5 1.3 0 1-.8 1.6-3 1.6Z"/><circle cx="7.5" cy="10.5" r="1"/><circle cx="10.5" cy="7.5" r="1"/><circle cx="14.5" cy="7.5" r="1"/><circle cx="17" cy="11" r="1"/></symbol>
+      <symbol id="i-chevron-down" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></symbol>
+      <symbol id="i-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+      <symbol id="i-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+      <symbol id="i-calendar" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 11h18"/></symbol>
+      <symbol id="i-server" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="7" rx="2"/><rect x="3" y="13" width="18" height="7" rx="2"/><path d="M7 7.5h.01M7 16.5h.01M11 7.5h4M11 16.5h4"/></symbol>
+      <symbol id="i-code" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m8 9-3 3 3 3M16 9l3 3-3 3M14 5l-4 14"/></symbol>
+      <symbol id="i-shield" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z"/><path d="m9 12 2 2 4-4"/></symbol>
+      <symbol id="i-users" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></symbol>
+      <symbol id="i-play" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m7 4 13 8-13 8V4Z"/></symbol>
+      <symbol id="i-edit" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.12 2.12 0 0 1 3 3L8 18l-4 1 1-4Z"/></symbol>
+      <symbol id="i-image" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="9" cy="9" r="2"/><path d="m21 15-5-5L5 21"/></symbol>
+      <symbol id="i-globe" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a15 15 0 0 1 0 18M12 3a15 15 0 0 0 0 18"/></symbol>
+      <symbol id="i-bolt" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 4 14h7l-1 8 9-12h-7l1-8Z"/></symbol>
+      <symbol id="i-sparkles" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3 1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9L12 3ZM19 16l.9 2.1L22 19l-2.1.9L19 22l-.9-2.1L16 19l2.1-.9L19 16Z"/></symbol>
+      <symbol id="i-send" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 2 11 13M22 2l-7 20-4-9-9-4Z"/></symbol>
+      <symbol id="i-clock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+      <symbol id="i-message" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2Z"/></symbol>
+    </defs>
+  </svg>
+
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- Header -->
+  <header class="site-header" id="site-header">
+    <div class="container nav-shell">
+      <a class="brand" href="#home" aria-label="Akshaj — home">
+        <span class="brand-mark" aria-hidden="true">A</span>
+        <span class="brand-text">
+          <strong>Akshaj</strong>
+          <span>Discord &amp; Minecraft Developer</span>
+        </span>
+      </a>
+
+      <nav class="primary-nav" id="primary-nav" aria-label="Primary navigation">
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#collaborations">Work</a>
+        <a href="#connect">Discord</a>
+        <a href="#contact">Contact</a>
+        <a class="btn btn-primary btn-sm nav-mobile-cta" href="mailto:itzakshaj12@gmail.com?subject=Meeting%20Request">
+          <svg class="icon" aria-hidden="true"><use href="#i-calendar"/></svg>
+          Book a meeting
+        </a>
+      </nav>
+
+      <div class="nav-actions">
+        <div class="theme-picker">
+          <button class="theme-toggle" id="theme-toggle" type="button" aria-haspopup="true" aria-expanded="false" aria-controls="theme-panel" aria-label="Change color theme">
+            <svg class="icon" aria-hidden="true"><use href="#i-palette"/></svg>
+            <span class="theme-toggle-label">Theme</span>
+            <svg class="icon theme-chevron" aria-hidden="true"><use href="#i-chevron-down"/></svg>
+          </button>
+          <div class="theme-panel" id="theme-panel" hidden>
+            <div class="theme-panel-head">
+              <div>
+                <strong>Choose a theme</strong>
+                <span>10 looks, same content.</span>
+              </div>
+              <button class="icon-btn theme-close" id="theme-close" type="button" aria-label="Close theme menu">
+                <svg class="icon" aria-hidden="true"><use href="#i-close"/></svg>
+              </button>
+            </div>
+            <div class="theme-options" id="theme-options" role="radiogroup" aria-label="Color theme"></div>
+          </div>
+        </div>
+
+        <a class="btn btn-primary btn-sm nav-cta" href="mailto:itzakshaj12@gmail.com?subject=Meeting%20Request">
+          <svg class="icon" aria-hidden="true"><use href="#i-calendar"/></svg>
+          Book a meeting
+        </a>
+
+        <button class="nav-toggle icon-btn" id="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="primary-nav">
+          <svg class="icon nav-icon-open" aria-hidden="true"><use href="#i-menu"/></svg>
+          <svg class="icon nav-icon-close" aria-hidden="true"><use href="#i-close"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- Hero -->
+    <section class="hero" id="home" aria-labelledby="hero-title">
+      <div class="hero-bg" aria-hidden="true">
+        <span class="orb orb-one"></span>
+        <span class="orb orb-two"></span>
+        <span class="orb orb-three"></span>
+        <span class="hero-grid-lines"></span>
+      </div>
+
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow" style="--i:0"><span class="pulse-dot" aria-hidden="true"></span> Available for select projects &amp; collaborations</p>
+          <h1 class="hero-title" id="hero-title" style="--i:1">Hi, I'm <span class="gradient-text">Akshaj.</span></h1>
+          <p class="hero-roles" style="--i:2">
+            Discord &amp; Minecraft Developer
+            <span aria-hidden="true">·</span>
+            Server Management Expert
+            <span aria-hidden="true">·</span>
+            Community Manager
+          </p>
+          <p class="hero-lead" style="--i:3">
+            With over four years of hands-on experience scaling high-traffic servers and managing major creator communities, I engineer dependable systems, build custom Discord and Minecraft infrastructure, and ship polished creative media.
+          </p>
+          <div class="hero-actions" style="--i:4">
+            <a class="btn btn-primary btn-lg" href="#projects">
+              View my work
+              <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"/></svg>
+            </a>
+            <a class="btn btn-ghost btn-lg" href="mailto:itzakshaj12@gmail.com?subject=Meeting%20Request">
+              <svg class="icon" aria-hidden="true"><use href="#i-calendar"/></svg>
+              Book a meeting
+            </a>
+          </div>
+          <ul class="hero-tags" aria-label="Other roles" style="--i:5">
+            <li>Animator</li>
+            <li>Freelancer</li>
+            <li>Vibe Coder</li>
+            <li>Creative Media</li>
+          </ul>
+        </div>
+
+        <div class="hero-visual" style="--i:3">
+          <div class="console-glow" aria-hidden="true"></div>
+          <div class="console-card">
+            <div class="console-top">
+              <span class="console-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+              <span class="console-path">community-os / overview</span>
+              <span class="status-pill"><span class="status-dot is-online" aria-hidden="true"></span>Operational</span>
+            </div>
+
+            <div class="console-head">
+              <p class="mono-label">Infrastructure snapshot</p>
+              <h2>Built to stay online.</h2>
+            </div>
+
+            <div class="console-rows">
+              <div class="console-row">
+                <span class="console-icon"><svg class="icon" aria-hidden="true"><use href="#i-server"/></svg></span>
+                <div class="console-info">
+                  <h3>Discord systems</h3>
+                  <p>Bots · permissions · security</p>
+                  <div class="meter" aria-hidden="true"><span style="width:92%"></span></div>
+                </div>
+                <div class="console-value"><strong>120+</strong><span>servers managed</span></div>
+              </div>
+              <div class="console-row">
+                <span class="console-icon"><svg class="icon" aria-hidden="true"><use href="#i-shield"/></svg></span>
+                <div class="console-info">
+                  <h3>Flagship communities</h3>
+                  <p>Creator hubs &amp; public servers</p>
+                  <div class="meter" aria-hidden="true"><span style="width:78%"></span></div>
+                </div>
+                <div class="console-value"><strong>40+</strong><span>popular servers</span></div>
+              </div>
+              <div class="console-row">
+                <span class="console-icon"><svg class="icon" aria-hidden="true"><use href="#i-sparkles"/></svg></span>
+                <div class="console-info">
+                  <h3>Creative pipeline</h3>
+                  <p>Websites · animation · video · design</p>
+                  <div class="meter" aria-hidden="true"><span style="width:86%"></span></div>
+                </div>
+                <div class="console-value"><strong>9</strong><span>core services</span></div>
+              </div>
+            </div>
+
+            <div class="console-footer">
+              <div class="mini-stat"><strong>4+</strong><span>years hands-on</span></div>
+              <div class="mini-stat"><strong>120+</strong><span>servers managed</span></div>
+              <div class="mini-stat"><strong>40+</strong><span>popular servers</span></div>
+            </div>
+          </div>
+
+          <div class="float-card float-a" aria-hidden="true">
+            <span class="float-icon"><svg class="icon"><use href="#i-shield"/></svg></span>
+            <div><span>Next up</span><strong>SkyLight</strong></div>
+            <span class="badge-soft badge-warning">Soon</span>
+          </div>
+          <div class="float-card float-b" aria-hidden="true">
+            <span class="float-icon"><svg class="icon"><use href="#i-bolt"/></svg></span>
+            <div><span>Studio</span><strong>NexoWave</strong></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Core focus strip -->
+      <div class="focus-strip" aria-label="Core focus">
+        <div class="container focus-grid">
+          <div class="focus-item">
+            <span class="focus-num">01</span>
+            <div>
+              <h3>Discord &amp; Minecraft Engineering</h3>
+              <p>Custom bots, permissions architecture, plugin configuration, and scalable server setups.</p>
+            </div>
+          </div>
+          <div class="focus-item">
+            <span class="focus-num">02</span>
+            <div>
+              <h3>Server &amp; Community Operations</h3>
+              <p>Managing big creators, vetting staff teams, and keeping high-traffic communities active.</p>
+            </div>
+          </div>
+          <div class="focus-item">
+            <span class="focus-num">03</span>
+            <div>
+              <h3>Media, Web &amp; Vibe Coding</h3>
+              <p>Animations, video editing, thumbnails, modern websites, and rapid creative prototyping.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Stats -->
+    <section class="stats" aria-label="Key numbers">
+      <div class="container stats-grid">
+        <div class="stat reveal" style="--delay:0ms">
+          <strong>4+</strong>
+          <span>Years Experience</span>
+          <p>Building, scaling, and operating active online communities</p>
+        </div>
+        <div class="stat reveal" style="--delay:90ms">
+          <strong>120+</strong>
+          <span>Servers Managed</span>
+          <p>Discord networks and Minecraft environments configured end-to-end</p>
+        </div>
+        <div class="stat reveal" style="--delay:180ms">
+          <strong>40+</strong>
+          <span>Popular Servers</span>
+          <p>High-traffic creator hubs and flagship public communities</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section class="section" id="about" aria-labelledby="about-title">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="section-label"><span>01</span> About</p>
+          <h2 id="about-title">Building communities and infrastructure <span class="accent-text">for big creators.</span></h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-copy reveal">
+            <p class="lead">I specialize in building, stabilizing, and managing online communities from the ground up—working alongside big creators across 120+ total servers and 40+ popular servers.</p>
+            <p>Beyond server architecture and operations, I create animations, edits, thumbnails, websites, and rapid vibe-coded tools.</p>
+            <p>My work sits where engineering meets operations: dependable Discord and Minecraft systems on one side, and a creative pipeline for the community on the other. That combination lets me support a creator's whole ecosystem, from backend setup to the content members see every day.</p>
+            <div class="about-actions">
+              <a class="btn btn-primary" href="#contact">
+                Start a project
+                <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"/></svg>
+              </a>
+              <a class="btn btn-ghost" href="#projects">Explore ventures</a>
+            </div>
+          </div>
+
+          <aside class="about-card reveal" style="--delay:120ms" aria-label="Profile summary">
+            <div class="about-card-head">
+              <span class="mono-label">Profile</span>
+              <span class="status-pill"><span class="status-dot is-online" aria-hidden="true"></span>Open to work</span>
+            </div>
+            <dl class="fact-list">
+              <div><dt>Name</dt><dd>Akshaj</dd></div>
+              <div><dt>Also known as</dt><dd>ItzAz12_ · ItzAkshaj</dd></div>
+              <div><dt>Focus</dt><dd>Discord, Minecraft, communities &amp; creative media</dd></div>
+              <div><dt>Experience</dt><dd>4+ years</dd></div>
+              <div><dt>Track record</dt><dd>120+ servers managed · 40+ popular servers</dd></div>
+              <div><dt>Studio</dt><dd>NexoWave</dd></div>
+              <div><dt>Building</dt><dd>SkyLight <span class="badge-soft badge-warning">Coming soon</span></dd></div>
+              <div><dt>Ways to work</dt><dd>Freelance builds · creator staffing · server operations</dd></div>
+            </dl>
+          </aside>
+        </div>
+
+        <div class="skills-block">
+          <div class="skills-head reveal">
+            <div>
+              <p class="section-label"><span>Capabilities</span></p>
+              <h3>Nine things I do well.</h3>
+            </div>
+            <div class="filter-group" role="group" aria-label="Filter capabilities">
+              <button class="filter-btn is-active" type="button" data-filter="all" aria-pressed="true">All</button>
+              <button class="filter-btn" type="button" data-filter="engineering" aria-pressed="false">Engineering</button>
+              <button class="filter-btn" type="button" data-filter="operations" aria-pressed="false">Operations</button>
+              <button class="filter-btn" type="button" data-filter="creative" aria-pressed="false">Creative</button>
+            </div>
+          </div>
+
+          <div class="skills-grid" id="skills-grid">
+            <article class="skill-card" data-category="engineering">
+              <div class="skill-card-top">
+                <span class="skill-icon"><svg class="icon" aria-hidden="true"><use href="#i-discord"/></svg></span>
+                <span class="skill-num">01</span>
+              </div>
+              <h4>Discord Development</h4>
+              <p>Custom bots, automated onboarding, ticket workflows, permissions architecture, and anti-raid hardening.</p>
+              <span class="skill-tag">Engineering</span>
+            </article>
+            <article class="skill-card" data-category="engineering">
+              <div class="skill-card-top">
+                <span class="skill-icon"><svg class="icon" aria-hidden="true"><use href="#i-server"/></svg></span>
+                <span class="skill-num">02</span>
+              </div>
+              <h4>Minecraft Development</h4>
+              <p>Custom server setups, plugin configuration, performance tuning, proxy networks, and gameplay systems.</p>
+              <span class="skill-tag">Engineering</span>
+            </article>
+            <article class="skill-card" data-category="operations">
+              <div class="skill-card-top">
+                <span class="skill-icon"><svg class="icon" aria-hidden="true"><use href="#i-shield"/></svg></span>
+                <span class="skill-num">03</span>
+              </div>
+              <h4>Server Management</h4>
+              <p>End-to-end infrastructure reliability, staff delegation, escalation protocols, and launch readiness.</p>
+              <span class="skill-tag">Operations</span>
+            </article>
+            <article class="skill-card" data-category="operations">
+              <div class="skill-card-top">
+                <span class="skill-icon"><svg class="icon" aria-hidden="true"><use href="#i-users"/></svg></span>
+                <span class="skill-num">04</span>
+              </div>
+              <h4>Community Management</h4>
+              <p>Creator community strategy, retention events, moderation culture, and high-volume member engagement.</p>
+              <span class="skill-tag">Operations</span>
+            </article>
+            <article class="skill-card" data-category="creative">
+              <div class="skill-card-top">
+                <span class="skill-icon"><svg class="icon" aria-hidden="true"><use href="#i-play"/></svg></span>
+                <span class="skill-num">05</span>
+              </div>
+              <h4>Animation</h4>
+              <p>Stylized motion sequences, intros, and visual storytelling tailored for gaming and creator channels.</p>
+              <span class="skill-tag">Creative</span>
+            </article>
+            <article class="skill-card" data-category="creative">
+              <div class="skill-card-top">
+                <span class="skill-icon"><svg class="icon" aria-hidden="true"><use href="#i-edit"/></svg></span>
+                <span class="skill-num">06</span>
+              </div>
+              <h4>Video Editing</h4>
+              <p>Paced retention-focused edits, sound design, and clean transitions for long-form and short-form content.</p>
+              <span class="skill-tag">Creative</span>
+            </article>
+            <article class="skill-card" data-category="creative">
+              <div class="skill-card-top">
+                <span class="skill-icon"><svg class="icon" aria-hidden="true"><use href="#i-image"/></svg></span>
+                <span class="skill-num">07</span>
+              </div>
+              <h4>Thumbnails</h4>
+              <p>High-contrast compositional thumbnails engineered for click-through clarity and visual identity.</p>
+              <span class="skill-tag">Creative</span>
+            </article>
+            <article class="skill-card" data-category="engineering">
+              <div class="skill-card-top">
+                <span class="skill-icon"><svg class="icon" aria-hidden="true"><use href="#i-code"/></svg></span>
+                <span class="skill-num">08</span>
+              </div>
+              <h4>Web Development</h4>
+              <p>Responsive portals, creator landing pages, and clean web dashboards built for fast delivery.</p>
+              <span class="skill-tag">Engineering</span>
+            </article>
+            <article class="skill-card" data-category="engineering">
+              <div class="skill-card-top">
+                <span class="skill-icon"><svg class="icon" aria-hidden="true"><use href="#i-bolt"/></svg></span>
+                <span class="skill-num">09</span>
+              </div>
+              <h4>Vibe Coding</h4>
+              <p>Rapid prototyping and iterative product shipping combining modern tooling with creative intuition.</p>
+              <span class="skill-tag">Engineering</span>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section class="section section-alt" id="projects" aria-labelledby="projects-title">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="section-label"><span>02</span> Projects</p>
+          <h2 id="projects-title">Ventures &amp; systems.</h2>
+          <p class="section-intro">A full-service studio for creators and two focused products: one shipping now, one opening for early access.</p>
+        </div>
+
+        <!-- NexoWave -->
+        <article class="project-card reveal" id="nexowave" aria-labelledby="nexowave-title">
+          <div class="project-visual">
+            <span class="visual-chip"><span class="pulse-dot" aria-hidden="true"></span>Flagship venture</span>
+            <div class="visual-art">
+              <svg viewBox="0 0 360 280" role="img" aria-label="Abstract network of connected nodes around the NexoWave mark">
+                <defs>
+                  <linearGradient id="nexo-grad" x1="0" y1="0" x2="1" y2="1">
+                    <stop offset="0" stop-color="var(--accent)"/>
+                    <stop offset="1" stop-color="var(--accent-2)"/>
+                  </linearGradient>
+                </defs>
+                <g fill="none" stroke="var(--border-strong)" stroke-width="1.3">
+                  <circle cx="180" cy="140" r="108" stroke-dasharray="4 8"/>
+                  <circle cx="180" cy="140" r="70"/>
+                  <path d="M180 140 90 74M180 140l96-58M180 140l76 72M180 140 78 202M180 140l8-93"/>
+                </g>
+                <g fill="var(--surface)" stroke="url(#nexo-grad)" stroke-width="2.2">
+                  <circle cx="90" cy="74" r="17"/>
+                  <circle cx="276" cy="82" r="13"/>
+                  <circle cx="256" cy="212" r="17"/>
+                  <circle cx="78" cy="202" r="12"/>
+                  <circle cx="188" cy="47" r="10"/>
+                </g>
+                <g fill="var(--accent)">
+                  <circle cx="90" cy="74" r="5"/>
+                  <circle cx="276" cy="82" r="4"/>
+                  <circle cx="256" cy="212" r="5"/>
+                  <circle cx="78" cy="202" r="3.5"/>
+                  <circle cx="188" cy="47" r="3.5"/>
+                </g>
+                <circle cx="180" cy="140" r="40" fill="var(--surface)" stroke="url(#nexo-grad)" stroke-width="2.4"/>
+                <text x="180" y="152" text-anchor="middle" font-family="Sora, sans-serif" font-size="38" font-weight="800" fill="url(#nexo-grad)">N</text>
+              </svg>
+            </div>
+            <div class="visual-caption"><span>NexoWave / 01</span><span>Creator &amp; server studio</span></div>
+          </div>
+
+          <div class="project-body">
+            <div class="project-meta">
+              <span class="pill">Venture 01</span>
+              <span class="pill pill-soft">Full-Service Creator &amp; Server Studio</span>
+            </div>
+            <h3 id="nexowave-title">NexoWave</h3>
+            <p class="project-lead">A service that provides staff to big creators and builds Minecraft servers, Discord servers, websites, animated videos, thumbnails, and editing.</p>
+            <p>NexoWave is a dedicated production and community operations partner built for major content creators and gaming brands. From assembling vetted staff teams and engineering scalable Minecraft and Discord ecosystems to delivering websites, animated videos, thumbnails, and full-cycle video editing, NexoWave unifies technical and creative execution under one roof.</p>
+            <ul class="check-list">
+              <li><span class="check-icon"><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg></span>Vetted staff placement and moderation leadership for large creators</li>
+              <li><span class="check-icon"><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg></span>Turnkey Minecraft and Discord server architecture built for high concurrency</li>
+              <li><span class="check-icon"><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg></span>Integrated creative pipeline covering websites, animations, thumbnails, and editing</li>
+            </ul>
+            <div class="chip-row" aria-label="NexoWave deliverables">
+              <span class="chip">Creator Staffing</span>
+              <span class="chip">Minecraft Servers</span>
+              <span class="chip">Discord Servers</span>
+              <span class="chip">Websites</span>
+              <span class="chip">Animated Videos</span>
+              <span class="chip">Thumbnails &amp; Editing</span>
+            </div>
+            <div class="project-actions">
+              <a class="btn btn-primary" href="mailto:itzakshaj12@gmail.com?subject=NexoWave%20Project%20Inquiry">
+                Discuss a NexoWave build
+                <svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"/></svg>
+              </a>
+              <button class="btn btn-ghost copy-btn" type="button" data-copy="itzakshaj12@gmail.com" data-copy-label="Copy email">
+                <svg class="icon" aria-hidden="true"><use href="#i-copy"/></svg>
+                <span class="copy-label">Copy email</span>
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <!-- SkyLight -->
+        <article class="project-card is-reversed reveal" id="skylight" aria-labelledby="skylight-title">
+          <div class="project-visual">
+            <span class="visual-chip visual-chip-warning">Coming soon</span>
+            <div class="visual-art">
+              <svg viewBox="0 0 360 280" role="img" aria-label="Abstract shield with orbiting rings for SkyLight">
+                <defs>
+                  <linearGradient id="sky-grad" x1="0" y1="0" x2="1" y2="1">
+                    <stop offset="0" stop-color="var(--accent)"/>
+                    <stop offset="1" stop-color="var(--accent-2)"/>
+                  </linearGradient>
+                </defs>
+                <g fill="none" stroke="var(--border-strong)" stroke-width="1.3">
+                  <ellipse cx="180" cy="140" rx="140" ry="56" transform="rotate(-24 180 140)" stroke-dasharray="4 8"/>
+                  <ellipse cx="180" cy="140" rx="140" ry="56" transform="rotate(34 180 140)" stroke-dasharray="2 9"/>
+                  <circle cx="180" cy="140" r="110" stroke-dasharray="3 10"/>
+                </g>
+                <circle cx="62" cy="94" r="6" fill="var(--accent)"/>
+                <circle cx="293" cy="192" r="4.5" fill="var(--accent-2)"/>
+                <path d="M180 67 238 89v49c0 38-23 65-58 78-35-13-58-40-58-78V89l58-22Z" fill="var(--surface)" stroke="url(#sky-grad)" stroke-width="2.6"/>
+                <path d="m158 141 15 15 30-33" fill="none" stroke="url(#sky-grad)" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </div>
+            <div class="visual-caption"><span>SkyLight / 02</span><span>Discord security bot</span></div>
+          </div>
+
+          <div class="project-body">
+            <div class="project-meta">
+              <span class="pill">Venture 02</span>
+              <span class="pill pill-warning">Coming Soon</span>
+            </div>
+            <h3 id="skylight-title">SkyLight</h3>
+            <p class="project-lead">An upcoming Discord configuration, moderation, and security bot with advanced features and easy setup.</p>
+            <p>SkyLight is an upcoming all-in-one Discord configuration, moderation, and security bot engineered for community owners who refuse to compromise between depth and simplicity. Designed from experience managing 120+ servers, SkyLight streamlines complex permission trees, automated threat mitigation, and moderation logs into a fast, intuitive setup flow.</p>
+            <ul class="check-list">
+              <li><span class="check-icon"><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg></span>Guided setup flow that configures roles, channels, and safeguards in minutes</li>
+              <li><span class="check-icon"><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg></span>Advanced moderation suite with structured case tracking and audit transparency</li>
+              <li><span class="check-icon"><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg></span>Proactive security layer engineered to protect high-traffic creator servers</li>
+            </ul>
+            <div class="chip-row" aria-label="SkyLight deliverables">
+              <span class="chip">Server Configuration</span>
+              <span class="chip">Automated Moderation</span>
+              <span class="chip">Raid &amp; Threat Security</span>
+              <span class="chip">Rapid Guided Setup</span>
+            </div>
+            <div class="project-actions">
+              <button class="btn btn-primary" type="button" data-open-early-access>
+                Request early access
+                <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"/></svg>
+              </button>
+              <a class="btn btn-ghost" href="#contact">Talk to Akshaj</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- SkyLight early access strip -->
+        <div class="ea-strip reveal" aria-labelledby="ea-strip-title">
+          <div>
+            <p class="section-label"><span>Upcoming</span> SkyLight</p>
+            <h3 id="ea-strip-title">Next-generation Discord setup, moderation, and security.</h3>
+            <p>SkyLight distills years of managing high-volume Discord communities into a single bot. Configure permissions, automate moderation workflows, and harden server security without tedious manual setup.</p>
+          </div>
+          <button class="btn btn-primary btn-lg" type="button" data-open-early-access>
+            Request early access
+            <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"/></svg>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Currently working at -->
+    <section class="section" id="collaborations" aria-labelledby="collaborations-title">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="section-label"><span>03</span> Currently working at</p>
+        </div>
+
+        <div class="collab-head reveal">
+          <h2 id="collaborations-title">Currently working with <span class="accent-text">private servers.</span></h2>
+          <p>Active private engagements remain confidential. Public collaboration slots below will be announced as they launch.</p>
+        </div>
+
+        <div class="collab-grid">
+          <article class="collab-card reveal">
+            <div class="collab-top">
+              <span class="mono-label">Public Collaboration 01</span>
+              <span class="pill pill-warning">Coming Soon</span>
+            </div>
+            <h3>Creator network infrastructure &amp; community leadership announcement pending public launch.</h3>
+          </article>
+          <article class="collab-card reveal" style="--delay:90ms">
+            <div class="collab-top">
+              <span class="mono-label">Public Collaboration 02</span>
+              <span class="pill pill-warning">Coming Soon</span>
+            </div>
+            <h3>Flagship Minecraft server engineering and staff operations partnership in preparation.</h3>
+          </article>
+          <article class="collab-card reveal" style="--delay:180ms">
+            <div class="collab-top">
+              <span class="mono-label">Public Collaboration 03</span>
+              <span class="pill pill-warning">Coming Soon</span>
+            </div>
+            <h3>Cross-platform Discord security and media production collaboration opening soon.</h3>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Connect / Discord widget -->
+    <section class="section section-alt" id="connect" aria-labelledby="connect-title">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="section-label"><span>04</span> Connect</p>
+          <h2 id="connect-title">Find me on <span class="accent-text">Discord.</span></h2>
+          <p class="section-intro">Want to talk servers, a new build, or SkyLight early access? The fastest way to reach me is Discord or email.</p>
+        </div>
+
+        <div class="connect-grid">
+          <!-- Discord widget -->
+          <div class="discord-widget reveal" id="discord-widget" data-state="fallback" aria-label="Discord contact card">
+            <div class="discord-banner" aria-hidden="true">
+              <span class="discord-banner-grid"></span>
+            </div>
+            <div class="discord-body">
+              <div class="discord-avatar-wrap">
+                <div class="discord-avatar" id="discord-avatar" aria-hidden="true"><span>A</span></div>
+                <span class="discord-status-dot is-contact" id="discord-status-dot" aria-hidden="true"></span>
+              </div>
+
+              <div class="discord-heading">
+                <div>
+                  <p class="mono-label">Discord</p>
+                  <h3 id="discord-display-name">Akshaj</h3>
+                  <p class="discord-handle" id="discord-handle">@ItzAz12_</p>
+                </div>
+                <span class="discord-status-label" id="discord-status-label">Direct contact</span>
+              </div>
+
+              <p class="discord-status-text" id="discord-status-text">Send a message on Discord — I usually reply within a day. Copy the handle below and add me.</p>
+
+              <div class="discord-activity" id="discord-activity" hidden>
+                <img id="discord-activity-image" src="" alt="" width="46" height="46">
+                <div class="discord-activity-copy">
+                  <span id="discord-activity-label">Playing</span>
+                  <strong id="discord-activity-name"></strong>
+                  <p id="discord-activity-detail"></p>
+                </div>
+              </div>
+
+              <div class="discord-actions">
+                <button class="btn btn-primary btn-sm copy-btn" type="button" data-copy="ItzAz12_" data-copy-label="Copy Discord handle">
+                  <svg class="icon" aria-hidden="true"><use href="#i-copy"/></svg>
+                  <span class="copy-label">Copy Discord handle</span>
+                </button>
+                <a class="btn btn-ghost btn-sm" id="discord-profile-link" href="https://discord.com/" target="_blank" rel="noopener noreferrer" hidden>
+                  Open profile
+                  <svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"/></svg>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Direct details -->
+          <div class="connect-card reveal" style="--delay:120ms">
+            <p class="section-label"><span>Direct line</span></p>
+            <h3>Let's build something reliable.</h3>
+            <p>Whether you are launching a creator community, scaling a Minecraft network, or looking for dedicated management and creative production, tell me what you need.</p>
+
+            <ul class="contact-list">
+              <li>
+                <span class="contact-icon"><svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg></span>
+                <div><span>Email</span><a href="mailto:itzakshaj12@gmail.com">itzakshaj12@gmail.com</a></div>
+                <button class="icon-btn copy-btn" type="button" data-copy="itzakshaj12@gmail.com" data-copy-label="" aria-label="Copy email address">
+                  <svg class="icon" aria-hidden="true"><use href="#i-copy"/></svg>
+                  <span class="copy-label sr-only">Copy email address</span>
+                </button>
+              </li>
+              <li>
+                <span class="contact-icon"><svg class="icon" aria-hidden="true"><use href="#i-discord"/></svg></span>
+                <div><span>Discord</span><strong>ItzAz12_</strong></div>
+                <button class="icon-btn copy-btn" type="button" data-copy="ItzAz12_" data-copy-label="" aria-label="Copy Discord handle">
+                  <svg class="icon" aria-hidden="true"><use href="#i-copy"/></svg>
+                  <span class="copy-label sr-only">Copy Discord handle</span>
+                </button>
+              </li>
+              <li>
+                <span class="contact-icon"><svg class="icon" aria-hidden="true"><use href="#i-github"/></svg></span>
+                <div><span>GitHub</span><a href="https://github.com/ItzMz12" target="_blank" rel="noopener noreferrer">github.com/ItzMz12</a></div>
+                <a class="icon-btn" href="https://github.com/ItzMz12" target="_blank" rel="noopener noreferrer" aria-label="Open GitHub profile in a new tab">
+                  <svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"/></svg>
+                </a>
+              </li>
+              <li>
+                <span class="contact-icon"><svg class="icon" aria-hidden="true"><use href="#i-clock"/></svg></span>
+                <div><span>Response time</span><strong>Usually within a day</strong></div>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section" id="contact" aria-labelledby="contact-title">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="section-label"><span>05</span> Contact</p>
+          <h2 id="contact-title">Let's talk about your <span class="accent-text">server or project.</span></h2>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-copy reveal">
+            <p class="lead">Whether you are launching a creator community, scaling a Minecraft network, or looking for dedicated management and creative production, schedule a conversation directly via email.</p>
+
+            <div class="contact-cta-row">
+              <a class="btn btn-primary" href="mailto:itzakshaj12@gmail.com?subject=Meeting%20Request">
+                <svg class="icon" aria-hidden="true"><use href="#i-calendar"/></svg>
+                Book a meeting
+              </a>
+              <button class="btn btn-ghost copy-btn" type="button" data-copy="itzakshaj12@gmail.com" data-copy-label="Copy email">
+                <svg class="icon" aria-hidden="true"><use href="#i-copy"/></svg>
+                <span class="copy-label">Copy email</span>
+              </button>
+            </div>
+
+            <div class="contact-note">
+              <svg class="icon" aria-hidden="true"><use href="#i-message"/></svg>
+              <p>Prefer Discord? Copy <strong>ItzAz12_</strong> and send a message or friend request. For project briefs, email works best.</p>
+            </div>
+
+            <div class="brief-card">
+              <p>A helpful first message</p>
+              <ul>
+                <li><strong>What</strong> the build or support you need</li>
+                <li><strong>When</strong> your deadline or launch date</li>
+                <li><strong>Scope</strong> one server, a network, or a full community</li>
+                <li><strong>Budget</strong> optional, but it helps me scope the work</li>
+              </ul>
+            </div>
+          </div>
+
+          <form class="contact-form reveal" id="contact-form" style="--delay:120ms" novalidate>
+            <div class="form-row">
+              <label for="contact-name">Name
+                <input id="contact-name" name="name" type="text" autocomplete="name" placeholder="Your name" required>
+              </label>
+              <label for="contact-email">Email
+                <input id="contact-email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required>
+              </label>
+            </div>
+
+            <label for="contact-topic">What do you need?
+              <span class="select-wrap">
+                <select id="contact-topic" name="topic" required>
+                  <option value="" selected disabled>Choose a topic</option>
+                  <option>Discord development</option>
+                  <option>Minecraft development</option>
+                  <option>Server or community management</option>
+                  <option>Creative media (animation, editing, thumbnails)</option>
+                  <option>Website or vibe-coded tool</option>
+                  <option>NexoWave build</option>
+                  <option>SkyLight early access</option>
+                  <option>Something else</option>
+                </select>
+                <svg class="icon select-icon" aria-hidden="true"><use href="#i-chevron-down"/></svg>
+              </span>
+            </label>
+
+            <label for="contact-message">Message
+              <textarea id="contact-message" name="message" rows="6" placeholder="Tell me about your server, community, or project. Include a timeline if you have one." required></textarea>
+            </label>
+
+            <button class="btn btn-primary btn-lg" type="submit">
+              <span class="submit-label">Send message</span>
+              <svg class="icon" aria-hidden="true"><use href="#i-send"/></svg>
+            </button>
+            <p class="form-hint" id="contact-form-hint" role="status">This opens your email app with the message ready to send to itzakshaj12@gmail.com.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a class="brand" href="#home" aria-label="Akshaj — back to top">
+            <span class="brand-mark" aria-hidden="true">A</span>
+            <span class="brand-text"><strong>Akshaj</strong><span>Discord &amp; Minecraft Developer</span></span>
+          </a>
+          <p>Thanks for visiting. Discord &amp; Minecraft development, server operations, and creator management.</p>
+        </div>
+        <nav class="footer-nav" aria-label="Footer navigation">
+          <a href="#home">Home</a>
+          <a href="#about">About</a>
+          <a href="#projects">Projects</a>
+          <a href="#collaborations">Work</a>
+          <a href="#connect">Discord</a>
+          <a href="#contact">Contact</a>
+        </nav>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© <span id="year">2026</span> Akshaj. All rights reserved.</p>
+        <div class="footer-socials">
+          <a class="icon-btn" href="mailto:itzakshaj12@gmail.com" aria-label="Email Akshaj">
+            <svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg>
+          </a>
+          <a class="icon-btn" href="https://github.com/ItzMz12" target="_blank" rel="noopener noreferrer" aria-label="Akshaj on GitHub">
+            <svg class="icon" aria-hidden="true"><use href="#i-github"/></svg>
+          </a>
+          <button class="icon-btn copy-btn" type="button" data-copy="ItzAz12_" data-copy-label="" aria-label="Copy Discord handle ItzAz12_">
+            <svg class="icon" aria-hidden="true"><use href="#i-discord"/></svg>
+            <span class="copy-label sr-only">Copy Discord handle</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- SkyLight early access dialog -->
+  <dialog class="modal" id="early-access-dialog" aria-labelledby="ea-title">
+    <div class="modal-card">
+      <button class="icon-btn modal-close" id="ea-close" type="button" aria-label="Close early access form">
+        <svg class="icon" aria-hidden="true"><use href="#i-close"/></svg>
+      </button>
+
+      <div id="ea-form-wrap">
+        <p class="section-label"><span>SkyLight</span> Early access</p>
+        <h2 id="ea-title">Join the early access list.</h2>
+        <p class="modal-lead">Reserve early testing access for SkyLight's configuration, moderation, and security toolkit.</p>
+
+        <form class="modal-form" id="early-access-form" novalidate>
+          <label for="ea-discord">Discord username
+            <input id="ea-discord" name="discord" type="text" autocomplete="off" placeholder="username" required>
+          </label>
+
+          <label for="ea-interest">What are you most interested in? <span class="optional">Optional</span>
+            <span class="select-wrap">
+              <select id="ea-interest" name="interest">
+                <option value="" selected>No preference yet</option>
+                <option>Server configuration</option>
+                <option>Automated moderation</option>
+                <option>Raid &amp; threat security</option>
+                <option>All of it</option>
+              </select>
+              <svg class="icon select-icon" aria-hidden="true"><use href="#i-chevron-down"/></svg>
+            </span>
+          </label>
+
+          <label for="ea-note">Anything else? <span class="optional">Optional</span>
+            <textarea id="ea-note" name="note" rows="3" placeholder="Tell me about your server or community."></textarea>
+          </label>
+
+          <button class="btn btn-primary btn-lg" type="submit">
+            Join the early access list
+            <svg class="icon" aria-hidden="true"><use href="#i-send"/></svg>
+          </button>
+          <p class="form-hint">This opens your email app with your request ready to send to itzakshaj12@gmail.com.</p>
+        </form>
+      </div>
+
+      <div class="modal-success" id="ea-success" hidden>
+        <span class="success-icon" aria-hidden="true"><svg class="icon"><use href="#i-check"/></svg></span>
+        <h2>Your request is ready.</h2>
+        <p>Your email app should now be open with your SkyLight early access request. Press send to deliver it.</p>
+        <p class="modal-fallback">No email app opened? Email <a href="mailto:itzakshaj12@gmail.com?subject=SkyLight%20Early%20Access%20Request">itzakshaj12@gmail.com</a> with <strong>SkyLight early access</strong> in the subject, or message <strong>ItzAz12_</strong> on Discord.</p>
+        <div class="modal-success-actions">
+          <button class="btn btn-primary" id="ea-done" type="button">Done</button>
+          <button class="btn btn-ghost copy-btn" type="button" data-copy="itzakshaj12@gmail.com" data-copy-label="Copy email">
+            <svg class="icon" aria-hidden="true"><use href="#i-copy"/></svg>
+            <span class="copy-label">Copy email</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </dialog>
+
+  <div class="sr-only" id="live-region" aria-live="polite" aria-atomic="true"></div>
+
+  <script src="assets/js/config.js"></script>
+  <script src="assets/js/app.js" defer></script>
+</body>
+</html>
